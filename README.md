@@ -1,10 +1,17 @@
 # 安晨文档小站 · Anchen Docs
 
-办公文档排版 · 安全培训资料 · Python 自动化小工具
+办公文档排版 · 安全培训资料 · Python 自动化与 AI 应用开发
 
 服务页（在线价目与演示）：https://wangchengxuanjunhui.github.io/anchen-docs/
 
 ## 可以做什么
+
+**Python 自动化与 AI 应用开发**
+- AI 应用：RAG 知识库问答、混合检索评估（Recall@K/MRR）、GraphRAG 多跳问答、工具调用 Agent、MCP 工具服务器、LLM 提示词评测、本地 LLM 部署、PII 脱敏与注入防护
+- 自动化：Playwright 登录/分页采集、表单自动化、电商价格监控告警、FFmpeg 视频管线
+- 文档与数据：PDF/Word 表格抽取与校验、发票与报告 DOCX+PDF 批量生成、Excel/CSV 清洗合并、数据看板
+- 数据与优化：时序异常检测与预测、MILP 排班优化、A/B 实验统计分析、SVD 推荐系统、ETF 动量策略回测、OpenCV 缺陷检测
+- 后端：FastAPI JWT 生产级后端、REST API、SQLite/PostgreSQL
 
 **办公文档与设计**
 - 汇报 / 答辩 PPT 美化、PPT 模板定制
@@ -31,6 +38,7 @@
 
 ## 代表仓库
 
+- [python-ai-portfolio](https://github.com/wangchengxuanjunhui/python-ai-portfolio) — 27 个可运行 Python / AI 自动化 Demo 与服务清单（均实测，含输出与截图）
 - [anchen-docs](https://github.com/wangchengxuanjunhui/anchen-docs) — 服务页源码与作品展示
 
 ## 联系
@@ -42,7 +50,8 @@
 
 ## English
 
-Independent developer focused on Python automation and AI applications: office document automation, safety-training materials, and small data tools.
+Independent developer focused on Python automation and AI applications: RAG / agents / MCP, document data extraction, office document automation, safety-training materials, and small data tools.
 
+Portfolio (27 runnable demos): https://github.com/wangchengxuanjunhui/python-ai-portfolio
 Service page: https://wangchengxuanjunhui.github.io/anchen-docs/
 WeChat: wcx15905213607
